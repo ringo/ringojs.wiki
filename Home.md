@@ -13,6 +13,9 @@ Overview of Ringo documentation resources.
   * [JavaScript (mozilla.org)](https://developer.mozilla.org/en/JavaScript/Reference)
   * [CommonJS](http://wiki.commonjs.org/wiki/CommonJS)
 
+## Tutorial
+  * [[Step 1: JavaScript Modules|Tutorial:-JavaScript-Modules]]
+
 ## Topic Pages
   * [[Command Line Tools|Command-Line-Tools]]
   * [[Module and Global Scope in Ringo|Module-and-Global-Scope-in-Ringo]]
