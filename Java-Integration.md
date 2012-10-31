@@ -2,7 +2,7 @@ Ringo's underlying JavaScript engine Rhino provides full access to any kind of J
 
 There are three ways to integrate your Java _classes_ (class files) and _libraries_ (jar files) with Ringo:
 
-1. Drop the Java class or library into the classpath.
+1. Drop the Java class or library into [the classpath](http://docs.oracle.com/javase/6/docs/technotes/tools/findingclasses.html).
 1. Drop the Java library (jar file) in the Ringo `lib` directory.
 1. Add the Java library (jar file) or package (directory) to the classpath.
 
@@ -26,6 +26,30 @@ It's generally a good practice to explicitly add specific libraries and packages
 *   End-users and programmers who download your package don't need to manually copy your libraries into the Ringo lib directory.
 *   Explicitly adding specific libraries and packages to the classpath throws an exception if the path is invalid or incorrect.
 *   Explicitly adding specific libraries and packages to the classpath serves as a form of documentation for programmers.
+
+## Examples
+
+The first example shows how your application can use standard Java classes and methods:
+
+    // Packages is a top-level variable by Rhino to
+    // to access Java packages in your JS code
+    var user = new Packages.com.yourbusiness.User();
+    user.setUsername("Bill");
+    
+    // Rhino provides a shortcut for java.* Packages
+    var log10 = java.lang.StrictMath.log10(1517.19234);
+
+To load a whole package you can use `importPackage(package)`:
+
+    // Add the Jena library to the classpath
+    addToClasspath("../lib/jena.jar");
+    
+    // Import a whole package from the loaded library
+    importPackage(com.hp.hpl.jena.query);
+    
+    // Use the com.hp.hpl.jena.query.Query class
+    var query = new Query();
+    query.executeStatement("...");
 
   [JVM]: http://en.wikipedia.org/wiki/Java_Virtual_Machine
   [ENV]: http://en.wikipedia.org/wiki/Environment_variable
