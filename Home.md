@@ -20,6 +20,7 @@ Overview of Ringo documentation resources.
   * [[Command Line Tools|Command-Line-Tools]]
   * [[Module and Global Scope in Ringo|Module-and-Global-Scope-in-Ringo]]
   * [[Logging|Logging]]
+  * [[Java Integration|Java-Integration]]
   * [[JSGI and Stick|JSGI-and-Stick]]
   * [[Profiler|Profiler]]
   * [[Debugger|Debugger]]
