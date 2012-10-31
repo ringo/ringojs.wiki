@@ -28,11 +28,8 @@ Ringo also provides a `module` object to each module with the following
 properties:
 
  * `id` - the canonical id of the module
-
  * `path` - the file path of the module resource
-
  * `uri` - the URL of the module resource
-
  * `exports` - assigning to this property allows modules to replace the
     default exports object.
 
