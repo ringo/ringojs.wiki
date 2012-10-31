@@ -1,6 +1,6 @@
 # Modules
 
-Ringo implements the CommonJS Modules 1.1 specification.
+Ringo implements the [CommonJS Modules 1.1](http://wiki.commonjs.org/wiki/Modules/1.1) specification.
 
 ## Anatomy of a Module
 
