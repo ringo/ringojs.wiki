@@ -1,6 +1,4 @@
-This document collects the coding standards that are in use in the RingoJS code base.
-
-Ultimately, there is one __golden rule__ almost universally applicable to open source projects:
+This document collects the coding standards that are in use in the Ringo code base. Ultimately, there is one __golden rule__ almost universally applicable to open source projects:
 
 > If you are extending, enhancing, or bug fixing already
 > implemented code, use the style that is already being
