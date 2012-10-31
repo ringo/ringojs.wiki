@@ -14,7 +14,7 @@ Overview of Ringo documentation resources.
   * [CommonJS](http://wiki.commonjs.org/wiki/CommonJS)
 
 ## Topic Pages
-  * [Command Line Tools](Command-Line-Tools)
+  * [[Command Line Tools|Command-Line-Tools]]
   * [Module and Global Scope in Ringo](Module-and-Global-Scope-in-Ringo)
   * [Logging](Logging)
   * [JSGI and Stick](JSGI-and-Stick)
