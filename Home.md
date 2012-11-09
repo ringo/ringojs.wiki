@@ -14,7 +14,7 @@ Overview of Ringo documentation resources.
   * [CommonJS](http://wiki.commonjs.org/wiki/CommonJS)
 
 ## Tutorial
-  * [Step 1: JavaScript Modules](Tutorial:-JavaScript-Modules)
+  * [Step 1: JavaScript Modules](Tutorial-–-JavaScript-Modules)
 
 ## Topic Pages
   * [Command Line Tools](Command-Line-Tools)
