@@ -12,4 +12,9 @@ once we shutdown the old logger, this one can have the ringostarr name and shoul
 
 the old packages page is gone; go through packages and upload the active ones to rpr.
 
-ringojs.org should have at least a small page describing rpr and how to install it. 
+ringojs.org should have at least a small page describing rpr and how to install it.
+
+## Usability / Structure
+
+* Add title of the page as prefix (multiple tabs!)
+* Promote packages.ringojs.org
