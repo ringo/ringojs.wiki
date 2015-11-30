@@ -27,8 +27,12 @@ Release date: Q1/2016
 
 ### fs module details
 
-| Method | 0.12 / java.nio | ≤ 0.11 / java.io | Description |
+| Detail / Method | 0.12 / java.nio | ≤ 0.11 / java.io | Description |
 --- | --- | --- | --- |
+POSIX | - | `org.ringojs.wrappers.POSIX` | no longer available
+file system | `FileSystems.getDefault();` | - | the fs module now uses the default file system for all operations
+file permissions | `ringo/utils/files.PosixPermissions` | `fs.Permissions` | `PosixPermissions` translate between Java NIO and JavaScript
+`fs.open()` options | enforced by Java NIO | only checked in module | given options will be translated into `StandardOpenOption`
 `fs.join("a", "b/")` | `a/b` | `a/b/` | Switched to `Paths.get("a","b/")` for paths joins
 
 # General
