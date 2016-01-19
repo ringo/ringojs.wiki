@@ -34,6 +34,7 @@ file system | `FileSystems.getDefault();` | - | the fs module now uses the defau
 file permissions | `ringo/utils/files.PosixPermissions` | `fs.Permissions` | `PosixPermissions` translate between Java NIO and JavaScript
 `fs.open()` options | enforced by Java NIO | only checked in module | given options will be translated into `StandardOpenOption`
 `fs.join("a", "b/")` | `a/b` | `a/b/` | Switched to `Paths.get("a","b/")` for paths joins
+`fs.canonical("non/./existing/path")` | Exception | `/non/existing/path` | java.nio requires an existing path for `canonical()`
 
 # General
 
