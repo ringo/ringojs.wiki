@@ -8,5 +8,6 @@
 1. Sign the checksums. Yo can use [`botic/ringodev-tools`](https://github.com/botic/ringodev-tools) for this task.
 1. Upload everything on ringojs.org under the URL `http://ringojs.org/downloads/ringojs-MAJOR.MINOR.PATCH.tar.gz`
 1. Update the brew formula: `https://github.com/Homebrew/homebrew-core/blob/master/Formula/ringojs.rb`
-1. Update the changelog: `http://ringojs.org/documentation/release_MAJOR_MINOR_PATCH/`
+1. Update the change log: `http://ringojs.org/documentation/release_MAJOR_MINOR_PATCH/`
+1. Change the footer and documentation frontpage to the newest release on ringojs.org
 1. Announce the release on the mailing list, Twitter, …
