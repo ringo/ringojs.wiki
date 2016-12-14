@@ -6,7 +6,7 @@
 1. Create a clean build without any packages in `packages`. You can use [`botic/ringodev-docker`](https://github.com/botic/ringodev-docker) for this task.
 1. Test the build on your local machine
 1. Sign the checksums. Yo can use [`botic/ringodev-tools`](https://github.com/botic/ringodev-tools) for this task.
-1. Upload everything on ringojs.org under the URL `http://ringojs.org/downloads/ringojs-MAJOR.MINOR.PATCH.tar.gz`
+1. Upload everything on ringojs.org under `https://github.com/ringo/ringojs.org/tree/master/releases`
 1. Update the brew formula: `https://github.com/Homebrew/homebrew-core/blob/master/Formula/ringojs.rb`
 1. Update the change log: `http://ringojs.org/documentation/release_MAJOR_MINOR_PATCH/`
 1. Change the footer and documentation frontpage to the newest release on ringojs.org
