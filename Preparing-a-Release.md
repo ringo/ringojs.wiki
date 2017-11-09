@@ -11,6 +11,7 @@
 1. Update the change log: `http://ringojs.org/documentation/release_MAJOR_MINOR_PATCH/`
 1. Change the footer and documentation frontpage to the newest release on ringojs.org
 1. Update the brew formula (with `--dry-run` first):
+ * Hint: You have to run `hub fork` inside of ` /usr/local/Homebrew/` before the first run!
  * `brew update && brew doctor`
  * `brew bump-formula-pr --strict ringojs --url=https://github.com/ringo/ringojs/releases/download/vX.Y.Z/ringojs-X.Y.Z.tar.gz --sha256=a04b....... --dry-run`
 1. Announce the release on the mailing list, Twitter, …
