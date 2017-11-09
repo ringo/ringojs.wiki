@@ -8,7 +8,9 @@
 1. Test the build on your local machine
 1. Sign the checksums. Yo can use [`botic/ringodev-tools`](https://github.com/botic/ringodev-tools) for this task.
 1. Upload everything on ringojs.org under `https://github.com/ringo/ringojs.org/tree/master/releases`
-1. Update the brew formula: `https://github.com/Homebrew/homebrew-core/blob/master/Formula/ringojs.rb`
 1. Update the change log: `http://ringojs.org/documentation/release_MAJOR_MINOR_PATCH/`
 1. Change the footer and documentation frontpage to the newest release on ringojs.org
+1. Update the brew formula (with `--dry-run` first):
+ * `brew update && brew doctor`
+ * `brew bump-formula-pr --strict ringojs --url=https://github.com/ringo/ringojs/releases/download/vX.Y.Z/ringojs-X.Y.Z.tar.gz --sha256=a04b....... --dry-run`
 1. Announce the release on the mailing list, Twitter, …
