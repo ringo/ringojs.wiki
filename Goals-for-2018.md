@@ -1,5 +1,3 @@
-_This document is work in progress / RFC!_
-
 * Update dependencies
   * Jetty 10
   * Rhino 1.7.8
