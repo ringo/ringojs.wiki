@@ -1,3 +1,4 @@
+* **Release RingoJS 2.0**
 * Encourage our users to take on with new Java 9/10/11 APIs like java.time, java.net.http (the new HTTP client), unmodifiable collections, or the new process management.
 * Update dependencies
   * Jetty
