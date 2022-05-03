@@ -1,7 +1,6 @@
 1. Update the version numbers:
-    1. `build.xml` has a `<property name="version" value="MAJOR.MINOR.PATCH"/>`
+    1. `gradle.properties` has a `version = MAJOR.MINOR.PATCH` string
     1. modify the version in `src/org/ringojs/engine/RhinoEngine.java` to `Collections.unmodifiableList(Arrays.asList(MAJOR, MINOR, PATCH));`
-    1. Add a new entry to the `debian/changelog`
 1. Create a new release tag on Github.
 1. Check the version number with `ringo -v`
 1. Create a clean build without any packages in `packages`. You can use [`botic/ringodev-docker`](https://github.com/botic/ringodev-docker) for this task.
